@@ -108,6 +108,8 @@ public class GameManager : MonoBehaviour
     public void ToMainMenu()
     {
         SceneManager.LoadScene("MainMenu");
+        // The next run brings its own GameManager; an old one would keep pointing at objects of this scene.
+        Destroy(gameObject);
     }
     public void CharacterSelection()
     {

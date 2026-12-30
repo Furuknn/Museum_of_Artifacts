@@ -33,8 +33,10 @@ public class MuseumEventManager : MonoBehaviour, IInteractable
     {
         if (Instance != this) Instance = this;
     }
-    private void Start()
+    private IEnumerator Start()
     {
+        // The museum is already loaded behind Character Select; the phone rings once the run has started.
+        yield return new WaitUntil(() => GameManager.Instance != null && GameManager.Instance.gameState == EGameState.INGAME);
         if (!callAnswered) CallEvent();
     }
 

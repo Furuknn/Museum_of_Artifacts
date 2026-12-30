@@ -38,7 +38,7 @@ public class GroundSlashProjectile : MonoBehaviour
         {
             rb.useGravity = false;
             rb.constraints = RigidbodyConstraints.FreezeRotation | RigidbodyConstraints.FreezePositionY;
-            rb.velocity = direction * speed;
+            rb.linearVelocity = direction * speed;
             StartCoroutine(SlowDown());
         }
 
@@ -89,11 +89,11 @@ public class GroundSlashProjectile : MonoBehaviour
         while (t < 1f)
         {
             t += slowDownRate;
-            rb.velocity = Vector3.Lerp(initialVelocity, Vector3.zero, t);
+            rb.linearVelocity = Vector3.Lerp(initialVelocity, Vector3.zero, t);
             yield return new WaitForSeconds(0.1f);
         }
 
-        rb.velocity = Vector3.zero;
+        rb.linearVelocity = Vector3.zero;
         stopped = true;
     }
     private IEnumerator LifetimeRoutine()

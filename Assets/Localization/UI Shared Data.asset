@@ -283,6 +283,810 @@ MonoBehaviour:
     m_Key: UI.selectSkill03.stats.nightstick
     m_Metadata:
       m_Items: []
+  - m_Id: 96145799778394112
+    m_Key: mainMenu.continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799816142848
+    m_Key: mainMenu.version40Beta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799816142849
+    m_Key: dialog.quitTheGame
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799816142850
+    m_Key: dialog.cancel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799816142851
+    m_Key: settings.gameplay
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337152
+    m_Key: settings.keyboardMouse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337153
+    m_Key: settings.audio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337154
+    m_Key: settings.video
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337155
+    m_Key: settings.graphics
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337156
+    m_Key: settings.revert
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337157
+    m_Key: settings.fieldOfView
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337159
+    m_Key: settings.cameraShake
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337160
+    m_Key: settings.crosshair
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337161
+    m_Key: settings.enemyHealthBars
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337162
+    m_Key: settings.language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337163
+    m_Key: settings.mouseSensitivity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337164
+    m_Key: settings.invertVerticalLook
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337165
+    m_Key: settings.move
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337166
+    m_Key: settings.jump
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337167
+    m_Key: settings.sprint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337168
+    m_Key: settings.interact
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337169
+    m_Key: settings.mainAttack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337170
+    m_Key: settings.secondaryAbility
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337171
+    m_Key: settings.ultimateAbility
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337172
+    m_Key: settings.pause
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337173
+    m_Key: settings.masterVolume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337174
+    m_Key: settings.music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337175
+    m_Key: settings.effects
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337176
+    m_Key: settings.interface
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337177
+    m_Key: settings.muteInBackground
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337178
+    m_Key: settings.displayMode
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337179
+    m_Key: settings.resolution
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337180
+    m_Key: settings.frameRateLimit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337181
+    m_Key: settings.vSync
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337182
+    m_Key: settings.brightness
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337183
+    m_Key: settings.quality
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337184
+    m_Key: settings.shadows
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337185
+    m_Key: settings.textures
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337186
+    m_Key: settings.antiAliasing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337187
+    m_Key: settings.bloom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337188
+    m_Key: settings.motionBlur
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337189
+    m_Key: option.fullscreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337190
+    m_Key: option.borderless
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337191
+    m_Key: option.windowed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337192
+    m_Key: option.unlimited
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337193
+    m_Key: option.performant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337194
+    m_Key: option.balanced
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337195
+    m_Key: option.highFidelity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337196
+    m_Key: option.off
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337197
+    m_Key: option.low
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337198
+    m_Key: option.medium
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337199
+    m_Key: option.high
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337200
+    m_Key: key.leftMouse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337201
+    m_Key: key.rightMouse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337202
+    m_Key: key.middleMouse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337203
+    m_Key: key.mouse4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337204
+    m_Key: key.mouse5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337205
+    m_Key: key.space
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337206
+    m_Key: key.up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337207
+    m_Key: key.down
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337208
+    m_Key: key.left
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337209
+    m_Key: key.right
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337210
+    m_Key: key.leftShift
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337211
+    m_Key: key.rightShift
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337212
+    m_Key: key.leftControl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337213
+    m_Key: key.rightControl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337214
+    m_Key: key.leftAlt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337215
+    m_Key: key.rightAlt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337216
+    m_Key: select.overview
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337217
+    m_Key: select.skills
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337218
+    m_Key: select.loadout
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337219
+    m_Key: select.startRun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337220
+    m_Key: select.age
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337221
+    m_Key: select.weapon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337222
+    m_Key: select.health
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337223
+    m_Key: stat.damage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337224
+    m_Key: stat.duration
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337225
+    m_Key: stat.cooldown
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337226
+    m_Key: stat.radius
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337227
+    m_Key: stat.dashRange
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337228
+    m_Key: pauseMenu.paused
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337229
+    m_Key: pauseMenu.quitToDesktop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337230
+    m_Key: pauseMenu.location
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337231
+    m_Key: pauseMenu.weapon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337232
+    m_Key: pauseMenu.ability
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337233
+    m_Key: pauseMenu.skillPoints
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337234
+    m_Key: pauseMenu.none
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337235
+    m_Key: skillCard.cost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337236
+    m_Key: skillCard.points
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337237
+    m_Key: upgrade.damage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337238
+    m_Key: upgrade.projectileSpeed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337239
+    m_Key: upgrade.doubleDamage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337240
+    m_Key: upgrade.cooldown
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337241
+    m_Key: upgrade.range
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337242
+    m_Key: upgrade.surfaceArea
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337243
+    m_Key: upgrade.duration
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337244
+    m_Key: upgrade.tickInterval
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337245
+    m_Key: upgrade.cameraResistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337246
+    m_Key: upgrade.slowDown
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337247
+    m_Key: upgrade.radius
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337248
+    m_Key: upgrade.stunTime
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337249
+    m_Key: upgrade.spinSpeed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337250
+    m_Key: upgrade.movementSpeed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337251
+    m_Key: upgrade.healing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531456
+    m_Key: upgrade.immunity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531457
+    m_Key: upgrade.deflect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531458
+    m_Key: hud.lv
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531459
+    m_Key: hud.skillPoint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531460
+    m_Key: hud.skillPoints
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531461
+    m_Key: place.museum
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531462
+    m_Key: boss.goblinKing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531463
+    m_Key: prompt.museum
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531464
+    m_Key: prompt.skillTree
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531465
+    m_Key: prompt.answer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531466
+    m_Key: prompt.take
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531467
+    m_Key: prompt.place
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531468
+    m_Key: prompt.choose
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531469
+    m_Key: prompt.confirm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531470
+    m_Key: prompt.show
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531471
+    m_Key: prompt.press
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531472
+    m_Key: prompt.interact
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531473
+    m_Key: prompt.enter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531474
+    m_Key: objective.answerThePhone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531475
+    m_Key: objective.touchTheAppleTree
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531476
+    m_Key: objective.enterTheGreedExhibit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531477
+    m_Key: objective.enterTheLyposExhibit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531478
+    m_Key: objective.enterTheThrenosExhibit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531479
+    m_Key: objective.enterTheDolvarisExhibit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531480
+    m_Key: objective.defeatTheEnemies
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531481
+    m_Key: objective.findTheBoss
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531482
+    m_Key: objective.defeatTheGoblinKing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531483
+    m_Key: objective.defeatLypos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531484
+    m_Key: objective.defeatThrenos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531485
+    m_Key: objective.enterThePortal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531486
+    m_Key: objective.openTheCastleGate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531487
+    m_Key: objective.enterTheCastle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531488
+    m_Key: gameOver.youDied
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531489
+    m_Key: gameOver.endOfDemoThanksForPlaying
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531490
+    m_Key: dolvaris.chooseYourCharacter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531491
+    m_Key: dolvaris.restart
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531492
+    m_Key: dolvaris.youLost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531493
+    m_Key: dolvaris.youWon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531494
+    m_Key: dolvaris.skipTurn1Move
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531495
+    m_Key: dolvaris.zaddy12xDefenceBonus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531496
+    m_Key: dolvaris.harper12xDamageBonus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531497
+    m_Key: dolvaris.action
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531498
+    m_Key: dolvaris.fate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531499
+    m_Key: dolvaris.lETSSTART
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531500
+    m_Key: dolvaris.cardsOverShufflingNewDeck
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531501
+    m_Key: dolvaris.countdownsDestroyed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531502
+    m_Key: dolvaris.moves
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531503
+    m_Key: dolvaris.cards
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531504
+    m_Key: dolvaris.maxDefense
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531505
+    m_Key: dolvaris.defense
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531506
+    m_Key: dolvaris.maxHeal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531507
+    m_Key: dolvaris.heal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531508
+    m_Key: dolvaris.blocked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531509
+    m_Key: dolvaris.comboDamage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531510
+    m_Key: dolvaris.trueDamage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531511
+    m_Key: dolvaris.damage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531512
+    m_Key: "door.sa\u011FdakiKap\u0131Do\u011FruS\xF6yl\xFCyorsaSa\u011FdakiDo\u011FruKap\u0131d\u0131r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531513
+    m_Key: "door.soldakiYalanS\xF6yl\xFCyorsaDo\u011FruKap\u0131Benim"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531514
+    m_Key: "door.sa\u011FdakiKap\u0131YalanS\xF6yl\xFCyor"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725760
+    m_Key: "door.soldakiKap\u0131Do\u011FruS\xF6yl\xFCyorsaDo\u011FruKap\u0131Benim"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725761
+    m_Key: "door.sar\u0131Kap\u0131Do\u011FruS\xF6yl\xFCyorsaDo\u011FruKap\u0131Benim"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725762
+    m_Key: "door.maviKap\u0131YalanS\xF6yl\xFCyor"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725763
+    m_Key: "door.k\u0131rm\u0131z\u0131Kap\u0131danGe\xE7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725764
+    m_Key: "door.soldakiKap\u0131Do\u011FruS\xF6yl\xFCyor"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725765
+    m_Key: "door.soldakiKap\u0131YalanS\xF6yl\xFCyor"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725766
+    m_Key: "door.ortadakiKap\u0131YalanS\xF6yl\xFCyor"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725767
+    m_Key: "door.maviKap\u0131danGe\xE7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725768
+    m_Key: "door.ortadakiKap\u0131Do\u011FruS\xF6yl\xFCyor"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725769
+    m_Key: "door.k\u0131rm\u0131z\u0131YalanS\xF6yl\xFCyorsaBenDo\u011FruKap\u0131y\u0131m"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725770
+    m_Key: "door.maviDo\u011FruS\xF6yl\xFCyor"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725771
+    m_Key: "door.benDo\u011FruKap\u0131y\u0131m"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725772
+    m_Key: "door.ye\u015FilKap\u0131danGe\xE7"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725773
+    m_Key: "door.do\u011FruKap\u0131IkinciOlan\u0131m\u0131z"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725774
+    m_Key: "door.sar\u0131Kap\u0131Do\u011FruS\xF6yl\xFCyor"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725775
+    m_Key: "door.do\u011FruKap\u0131K\u0131rm\u0131z\u0131d\u0131r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725776
+    m_Key: "door.sar\u0131Kap\u0131Do\u011FruS\xF6yl\xFCyorsaSa\u011FdakiKap\u0131DaDo\u011FruS\xF6yl\xFCyordur"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725777
+    m_Key: "door.\u0130kinciKap\u0131Do\u011FruS\xF6yl\xFCyor"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725778
+    m_Key: "door.do\u011FruKap\u0131K\u0131rm\u0131z\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725779
+    m_Key: "door.maviKap\u0131Do\u011FruS\xF6yl\xFCyor"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725780
+    m_Key: "door.ye\u015FilKap\u0131YalanS\xF6yl\xFCyor"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725781
+    m_Key: "door.do\u011FruKap\u0131Sar\u0131"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725782
+    m_Key: "door.ye\u015FilKap\u0131Do\u011FruS\xF6yl\xFCyor"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725783
+    m_Key: "door.turuncuKap\u0131YalanS\xF6yl\xFCyor"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725784
+    m_Key: "door.turuncuKap\u0131Do\u011FruS\xF6yl\xFCyor"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725785
+    m_Key: "door.do\u011FruKap\u0131Benim"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725786
+    m_Key: "door.do\u011FruKap\u0131Turuncu"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725787
+    m_Key: "door.sar\u0131Kap\u0131YalanS\xF6yl\xFCyor"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725788
+    m_Key: "door.do\u011FruKap\u0131K\u0131rm\u0131z\u0131De\u011Fil"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799849697280
+    m_Key: ability.lightBeam
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799849697281
+    m_Key: ability.expandingBeam
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799849697282
+    m_Key: ability.lightBomb
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799849697283
+    m_Key: ability.asteroidDestroyer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799849697284
+    m_Key: ability.punishingBonk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799849697285
+    m_Key: ability.powerSmash
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799849697286
+    m_Key: ability.judgementCall
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799849697287
+    m_Key: ability.nightDash
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799849697288
+    m_Key: ability.accessDenied
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

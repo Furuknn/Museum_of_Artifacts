@@ -49,7 +49,6 @@ public class EnemyScript : MonoBehaviour, IDamageable
     [SerializeField, Range(0f, 50f)] private float rotationSpeed = 5f;
     [SerializeField] private float chaseRange = 15f;
     [SerializeField] private float attackRange = 5f;
-    [SerializeField] private float attackCooldown = 1.5f;
     private bool isRotating = true;
     private Quaternion targetRotation;
     private float patrolTimer;
@@ -76,8 +75,6 @@ public class EnemyScript : MonoBehaviour, IDamageable
     float lastClickedTime;
     //float lastComboTime;
     int comboCounter;
-    float maxCombatTime = 0.5f;
-    float maxClickTime = 0.2f;
     [Header("Xp Gave")]
     [SerializeField] private GameObject xpAssetPrefab;
     [SerializeField, Range(0.1f, 100f)] private float xpGave = 10f;
@@ -127,7 +124,7 @@ public class EnemyScript : MonoBehaviour, IDamageable
     }
     private void FindPlayerGO()
     {
-        playerGO = FindObjectOfType<ThirdPersonController>().gameObject;
+        playerGO = FindFirstObjectByType<ThirdPersonController>().gameObject;
 
     }
     private void HealthUI()
@@ -315,6 +312,7 @@ public class EnemyScript : MonoBehaviour, IDamageable
 
         enemyHealth -= damage;
         lastDamageTime = Time.time;
+        CombatEvents.RaiseEnemyHit();
 
         Debug.Log("Enemy Dealed damage" + damage);
 
@@ -332,7 +330,7 @@ public class EnemyScript : MonoBehaviour, IDamageable
             return;
         }
 
-        if (!healthBar.activeSelf)
+        if (!healthBar.activeSelf && GameSettings.EnemyHealthBars)
         {
             healthBar.SetActive(true);
         }

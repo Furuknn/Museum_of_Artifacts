@@ -30,10 +30,16 @@ public class SubLevelManager : MonoBehaviour
     [SerializeField] private Collider bossTrigerCollider;
 
     [SerializeField] private GameObject exitPortal;
+    // Read by the HUD
+    public int EnemyTotal { get; private set; }
+    public int EnemiesLeft => allEnemyList.Count;
+    public bool IsPortalOpen => exitPortal != null && exitPortal.activeSelf;
+
     void Awake()
     {
         if (Instance == null) Instance = this;
         SpawnEnemies();
+        EnemyTotal = allEnemyList.Count;
     }
     private void Start()
     {

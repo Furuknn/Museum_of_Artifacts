@@ -189,6 +189,74 @@ MonoBehaviour:
     m_Localized: SKILL POINTS AVAILABLE
     m_Metadata:
       m_Items: []
+  - m_Id: 94301841645363200
+    m_Localized: SKILL POINT AVAILABLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334720
+    m_Localized: Increase the damage of the Power Smash by 25%
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334721
+    m_Localized: Decrease the cooldown of the Power Smash by 20%
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334722
+    m_Localized: Increase the radius of the Power Smash by 25%
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334723
+    m_Localized: Increase the stun time of the Power Smash by 30%
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334724
+    m_Localized: Increase the duration of the Judgement Call by 20%
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334725
+    m_Localized: Increase the spin speed of the Judgement Call by 15%
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334726
+    m_Localized: Increase the movement speed during Judgement Call by 100%
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334727
+    m_Localized: Regenerate health while Judgement Call is active
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334728
+    m_Localized: Increase the damage of the Night-Dash by 30%
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334729
+    m_Localized: Decrease the cooldown of the Night-Dash by 25%
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334730
+    m_Localized: Increase the range of the Night-Dash by 40%
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334731
+    m_Localized: Take no damage while dashing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334732
+    m_Localized: Increase the duration of Access Denied by 50%
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334733
+    m_Localized: Deflect the damage dealt to the shield
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334734
+    m_Localized: Decrease the cooldown of Access Denied by 30%
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334735
+    m_Localized: Remove the slow down effect of Access Denied
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

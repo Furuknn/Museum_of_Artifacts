@@ -10,8 +10,6 @@ public class FloorPuzzleManager : MonoBehaviour, IInteractable
     public List<FloorPuzzleButton> buttons;
     public List<int> pressedNumbers;
     public int buttonsNeedToPress;
-    float enemiesToSpawn = 2;
-    float enemiesMultiplier = 1;
     public Transform enemyPos;
     public GameObject enemyGroup;
     public bool isDone = false;

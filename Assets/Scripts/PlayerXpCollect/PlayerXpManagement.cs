@@ -52,7 +52,7 @@ public class PlayerXpManagement : MonoBehaviour
     private void UpdateXpUI()
     {
         inGameXpBarUI.fillAmount = Mathf.MoveTowards(inGameXpBarUI.fillAmount, playerXp / xpReqToLvlUp, reduceSpeed * Time.deltaTime);
-        inGameLevelPointUI.text = $"Level Point: {levelPoint}";
+        inGameLevelPointUI.text = $"{GameText.Get("hud", "Lv")}: {levelPoint}";
     }
     public void ModifyXp(float amount)
     {

@@ -81,6 +81,23 @@ public class AbilitySelectionManager : MonoBehaviour
         OnAbilityConfirmed?.Invoke();
     }
 
+    /// <summary>The ability kept from the last choice, or an empty text.</summary>
+    public static string SavedAbility => PlayerPrefs.GetString(AbilityKey);
+
+    /// <summary>The choice made in Character Select. Closes the "choose your ability" step of the skill tree.</summary>
+    public void ChooseBeforeRun(string abilityKey)
+    {
+        PlayerPrefs.SetString(AbilityKey, abilityKey);
+        PlayerPrefs.Save();
+
+        // Confirm closes its own panel; without an active group it does nothing else.
+        activeGroup = null;
+        foreach (var group in characterGroups)
+            if (group.confirmButton != null) group.confirmButton.onClick.Invoke();
+
+        OnAbilityConfirmed?.Invoke();
+    }
+
     public void ResetSkillTree()
     {
         SkillTreeManager.Instance.DeleteUpgradePrefs();

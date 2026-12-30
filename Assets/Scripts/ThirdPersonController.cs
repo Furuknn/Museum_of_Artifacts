@@ -29,7 +29,6 @@ public class ThirdPersonController : MonoBehaviour
     [SerializeField, Range(0f, 1f)] private float rotationSmoothTime = 0.5f;
     private float rotationVelocity;
     private bool canMove = true;
-    bool isLanded = true;
 
     [Header("Sprint")]
     [SerializeField] private float sprintMultiplier = 1.6f;
@@ -63,6 +62,7 @@ public class ThirdPersonController : MonoBehaviour
     [SerializeField] private GameObject interactionIndicator;
 
     private IInteractable currentInteractable;
+    internal IInteractable CurrentInteractable => currentInteractable;
     private bool canInteract = true;
 
     [Header("Input & Animation")]
@@ -226,7 +226,7 @@ public class ThirdPersonController : MonoBehaviour
     void MovementHandle()
     {
         if (isAttacking) return;
-        isSprinting = Input.GetKey(KeyCode.LeftShift);
+        isSprinting = GameSettings.IsKeyHeld(GameKey.Sprint);
         Vector2 movementInput = playerInputActions.Player.Movement.ReadValue<Vector2>();
         Vector3 direction = new Vector3(movementInput.x, 0f, movementInput.y).normalized;
 
@@ -308,7 +308,7 @@ public class ThirdPersonController : MonoBehaviour
 
         if (animator != null)
         {
-            ChangeFOV(65, 0.1f);
+            ChangeFOV(GameSettings.FieldOfView + 5f, 0.1f);
             animator.SetBool("isSprinting", true);
             animator.SetFloat("moveSpeed", 1.4f);
         }
@@ -320,7 +320,7 @@ public class ThirdPersonController : MonoBehaviour
 
         if (animator != null)
         {
-            ChangeFOV(60, 0.1f);
+            ChangeFOV(GameSettings.FieldOfView, 0.1f);
             animator.SetBool("isSprinting", false);
             animator.SetFloat("moveSpeed", 1f);
         }
@@ -388,7 +388,6 @@ public class ThirdPersonController : MonoBehaviour
                 animator.SetBool("isFalling", false);
                 animator.SetBool("isJumping", false);
             }
-            isLanded = true;
             StartCoroutine(LandSlowness());
         }
 
@@ -437,7 +436,6 @@ public class ThirdPersonController : MonoBehaviour
     private void ExecuteJump()
     {
         verticalVelocity = jumpForce;
-        isLanded = false;
 
         if (isNoClip) verticalVelocity = jumpForce;   // NoClip still works
 

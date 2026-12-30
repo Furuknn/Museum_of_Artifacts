@@ -10,7 +10,6 @@ public class DoorPuzzleDoor : MonoBehaviour, IPlayerRespawn
     public GameObject door1;
     //public GameObject door2;
     public GameObject trap;
-    bool isOpened = false;
     public TextMeshPro hint;
 
     private void Awake()
@@ -50,12 +49,10 @@ public class DoorPuzzleDoor : MonoBehaviour, IPlayerRespawn
     {
         door1.transform.DOLocalRotate(new Vector3(0, -90, 0), 1f).SetEase(Ease.OutBounce);
         //door2.transform.DOLocalRotate(new Vector3(0, -90, 0), 1f).SetEase(Ease.OutBounce);
-        isOpened = true;
     }
     void CloseDoor()
     {
         door1.transform.DOLocalRotate(new Vector3(0, 0, 0), 1f).SetEase(Ease.OutBounce);
         //door2.transform.DOLocalRotate(new Vector3(0, 0, 0), 1f).SetEase(Ease.OutBounce);
-        isOpened = false;
     }
 }

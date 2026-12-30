@@ -14,6 +14,7 @@ public class LevelObjectInteraction : MonoBehaviour, IInteractable
     private bool _isInteractable = true;
 
     public bool isInteractable() => _isInteractable;
+    public string SceneToLoad => loadToScene;
     
     private void Awake()
     {

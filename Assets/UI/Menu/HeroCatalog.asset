@@ -1,0 +1,821 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc4ffb19c5199d146a48530b2fcc672b, type: 3}
+  m_Name: HeroCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::HeroCatalog
+  heroes:
+  - name: HARPER
+    gameIndex: 1
+    age: 24
+    weapon: Flashlight
+    portrait: {fileID: 21300000, guid: c2d88023646008a48a643f638919b06d, type: 3}
+    stats: {fileID: 11400000, guid: 33c8f4b6d243cf445a1d4e2e5b583388, type: 2}
+    weaponStats: {fileID: 11400000, guid: 24256ea819638ce46b984818b510831e, type: 2}
+    mainAttack:
+      key: 
+      nameKey: UI.heroMainAbility.flashlight
+      name: Light Beam
+      description: Continuously shoot blue light beams. Deals low single target damage.
+      icon: {fileID: 21300000, guid: 194544a625511764eb7cfb399ebf3657, type: 3}
+      locked: 0
+      stats: []
+      upgrades:
+      - id: BeamUpgrade_01
+        title: Damage
+        value: +15%
+        description: Increase the damage of the Main Attack by 15%
+        icon: {fileID: 21300000, guid: 0d46f826ba3b86b4a8f4b528f91e77d5, type: 3}
+        needs: -1
+        isReady: 1
+        descriptionKey: skillTree.flashlight.beamUpg01
+      - id: BeamUpgrade_02
+        title: Projectile speed
+        value: +20%
+        description: Increase the projectile speed of the Main Attack by 20%
+        icon: {fileID: 21300000, guid: b29a9505648659541887e3e335a75e1e, type: 3}
+        needs: 0
+        isReady: 1
+        descriptionKey: skillTree.flashlight.beamUpg02
+      - id: BeamUpgrade_03
+        title: Double damage
+        value: 20%
+        description: Get an increased 20% chance of dealing double the damage with
+          Main Attacks
+        icon: {fileID: 21300000, guid: b7695b70a02f4d749a90a15705ecf5d5, type: 3}
+        needs: 1
+        isReady: 1
+        descriptionKey: skillTree.flashlight.beamUpg03
+      - id: BeamUpgrade_04
+        title: Cooldown
+        value: -10%
+        description: Decrease the cooldown of the Main Attack by 10%
+        icon: {fileID: 21300000, guid: 31401bb3075d9c54caab6255de70bc78, type: 3}
+        needs: -1
+        isReady: 1
+        descriptionKey: skillTree.flashlight.beamUpg04
+      - id: BeamUpgrade_05
+        title: Double damage
+        value: 35%
+        description: Get an increased 35% chance of dealing double the damage with
+          Main Attacks
+        icon: {fileID: 21300000, guid: b7695b70a02f4d749a90a15705ecf5d5, type: 3}
+        needs: 3
+        isReady: 1
+        descriptionKey: skillTree.flashlight.beamUpg05
+      - id: BeamUpgrade_06
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 4
+        isReady: 0
+        descriptionKey: skillTree.flashlight.beamUpg06
+      - id: BeamUpgrade_07
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 5
+        isReady: 0
+        descriptionKey: skillTree.flashlight.beamUpg07
+      - id: BeamUpgrade_08
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 4
+        isReady: 0
+        descriptionKey: skillTree.flashlight.beamUpg08
+    secondaries:
+    - key: WideBeam
+      nameKey: UI.heroSecondaryAbility01.flashlight
+      name: Expanding Beam
+      description: Fire a beam that widens as it travels, piercing all and dealing
+        AoE damage.
+      icon: {fileID: 21300000, guid: e2c63b9ca92711843abe4699d1c4c628, type: 3}
+      locked: 0
+      stats:
+      - label: DAMAGE
+        value: '{wideDamage}'
+      - label: DURATION
+        value: '{wideLifetime}s'
+      - label: COOLDOWN
+        value: '{wideCooldown}s'
+      upgrades:
+      - id: WideUpgrade_01
+        title: Damage
+        value: +10%
+        description: Increase the damage of the Expanding Beam by 10%
+        icon: {fileID: 21300000, guid: 0d46f826ba3b86b4a8f4b528f91e77d5, type: 3}
+        needs: -1
+        isReady: 1
+        descriptionKey: skillTree.flashlight.wideUpg01
+      - id: WideUpgrade_02
+        title: Range
+        value: +20%
+        description: Increase the range of the Expanding Beam by 20%
+        icon: {fileID: 21300000, guid: be360f9e5756238489e7f4e3c4cda8bd, type: 3}
+        needs: 0
+        isReady: 1
+        descriptionKey: skillTree.flashlight.wideUpg02
+      - id: WideUpgrade_03
+        title: Surface area
+        value: +15%
+        description: Increase the surface area of the Expanding Beam by 15%
+        icon: {fileID: 21300000, guid: 341563f48ba88424d9893eb4221abaf9, type: 3}
+        needs: 0
+        isReady: 1
+        descriptionKey: skillTree.flashlight.wideUpg03
+      - id: WideUpgrade_04
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 2
+        isReady: 0
+        descriptionKey: skillTree.flashlight.wideUpg04
+      - id: WideUpgrade_05
+        title: Projectile speed
+        value: +10%
+        description: Increase the projectile speed of the Expanding Beam by 10%
+        icon: {fileID: 21300000, guid: b29a9505648659541887e3e335a75e1e, type: 3}
+        needs: -1
+        isReady: 1
+        descriptionKey: skillTree.flashlight.wideUpg05
+      - id: WideUpgrade_06
+        title: Cooldown
+        value: -12%
+        description: Decrease the cooldown of the Expanding Beam by 12%
+        icon: {fileID: 21300000, guid: 31401bb3075d9c54caab6255de70bc78, type: 3}
+        needs: 4
+        isReady: 1
+        descriptionKey: skillTree.flashlight.wideUpg06
+      - id: WideUpgrade_07
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 4
+        isReady: 0
+        descriptionKey: skillTree.flashlight.wideUpg07
+      - id: WideUpgrade_08
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 6
+        isReady: 0
+        descriptionKey: skillTree.flashlight.wideUpg08
+    - key: LightBomb
+      nameKey: UI.heroSecondaryAbility02.flashlight
+      name: Light Bomb
+      description: Hold to aim, release to launch a bomb. Explodes on impact, dealing
+        AoE damage every {bombTick}s.
+      icon: {fileID: 21300000, guid: 618272ca663107a40b2048bb3444555f, type: 3}
+      locked: 0
+      stats:
+      - label: DAMAGE
+        value: '{bombDamage}'
+      - label: DURATION
+        value: '{bombLifetime}s'
+      - label: COOLDOWN
+        value: '{bombCooldown}s'
+      upgrades:
+      - id: BombUpgrade_01
+        title: Damage
+        value: +10%
+        description: Increase the damage of the Light Bomb by 10%
+        icon: {fileID: 21300000, guid: 0d46f826ba3b86b4a8f4b528f91e77d5, type: 3}
+        needs: -1
+        isReady: 1
+        descriptionKey: skillTree.flashlight.bombUpg01
+      - id: BombUpgrade_02
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 0
+        isReady: 0
+        descriptionKey: skillTree.flashlight.bombUpg02
+      - id: BombUpgrade_03
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 0
+        isReady: 0
+        descriptionKey: skillTree.flashlight.bombUpg03
+      - id: BombUpgrade_04
+        title: Duration
+        value: +20%
+        description: Increase the duration of the Light Bomb by 20%
+        icon: {fileID: 21300000, guid: 0471fc8dfcc42974cbeb6f7a38994057, type: 3}
+        needs: 2
+        isReady: 1
+        descriptionKey: skillTree.flashlight.bombUpg04
+      - id: BombUpgrade_05
+        title: Damage
+        value: +15%
+        description: Increase the damage of the Light Bomb by 15%
+        icon: {fileID: 21300000, guid: 0d46f826ba3b86b4a8f4b528f91e77d5, type: 3}
+        needs: -1
+        isReady: 1
+        descriptionKey: skillTree.flashlight.bombUpg05
+      - id: BombUpgrade_06
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 4
+        isReady: 0
+        descriptionKey: skillTree.flashlight.bombUpg06
+      - id: BombUpgrade_07
+        title: Tick interval
+        value: -8%
+        description: Decrease the tick interval of the Light Bomb by 8%
+        icon: {fileID: 21300000, guid: 31401bb3075d9c54caab6255de70bc78, type: 3}
+        needs: 4
+        isReady: 1
+        descriptionKey: skillTree.flashlight.bombUpg07
+      - id: BombUpgrade_08
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 6
+        isReady: 0
+        descriptionKey: skillTree.flashlight.bombUpg08
+    - key: LightSaber
+      nameKey: UI.heroSecondaryAbility03.flashlight
+      name: Light Saber
+      description: 
+      icon: {fileID: 0}
+      locked: 1
+      stats: []
+      upgrades:
+      - id: SaberUpgrade_01
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: -1
+        isReady: 0
+        descriptionKey: skillTree.flashlight.saberUpg01
+      - id: SaberUpgrade_02
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 0
+        isReady: 0
+        descriptionKey: skillTree.flashlight.saberUpg02
+      - id: SaberUpgrade_03
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 0
+        isReady: 0
+        descriptionKey: skillTree.flashlight.saberUpg03
+      - id: SaberUpgrade_04
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 2
+        isReady: 0
+        descriptionKey: skillTree.flashlight.saberUpg04
+      - id: SaberUpgrade_05
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: -1
+        isReady: 0
+        descriptionKey: skillTree.flashlight.saberUpg05
+      - id: SaberUpgrade_06
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 4
+        isReady: 0
+        descriptionKey: skillTree.flashlight.saberUpg06
+      - id: SaberUpgrade_07
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 4
+        isReady: 0
+        descriptionKey: skillTree.flashlight.saberUpg07
+      - id: SaberUpgrade_08
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 6
+        isReady: 0
+        descriptionKey: skillTree.flashlight.saberUpg08
+    ultimate:
+      key: 
+      nameKey: UI.heroUltimateAbility.flashlight
+      name: Asteroid Destroyer
+      description: Unleash a strong, heavy red beam that lasts {ultimateDuration}
+        seconds and deals high AoE damage over time.
+      icon: {fileID: 21300000, guid: 011528193b5a3a546b57d9f9235c02ff, type: 3}
+      locked: 0
+      stats: []
+      upgrades:
+      - id: FlashUltUpgrade_01
+        title: Damage
+        value: +10%
+        description: Increase the damage of the Asteroid Destroyer by 10%
+        icon: {fileID: 21300000, guid: 0d46f826ba3b86b4a8f4b528f91e77d5, type: 3}
+        needs: -1
+        isReady: 1
+        descriptionKey: skillTree.flashlight.flashUltUpg01
+      - id: FlashUltUpgrade_02
+        title: Camera resistance
+        value: -15%
+        description: Decrease the camera resistance of the Asteroid Destroyer by
+          15%
+        icon: {fileID: 21300000, guid: be360f9e5756238489e7f4e3c4cda8bd, type: 3}
+        needs: 0
+        isReady: 1
+        descriptionKey: skillTree.flashlight.flashUltUpg02
+      - id: FlashUltUpgrade_03
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 1
+        isReady: 0
+        descriptionKey: skillTree.flashlight.flashUltUpg03
+      - id: FlashUltUpgrade_04
+        title: Slow down
+        value: -30%
+        description: Decrease the slow down effect of the Asteroid Destroyer by 30%
+        icon: {fileID: 21300000, guid: b29a9505648659541887e3e335a75e1e, type: 3}
+        needs: -1
+        isReady: 1
+        descriptionKey: skillTree.flashlight.flashUltUpg04
+      - id: FlashUltUpgrade_05
+        title: Cooldown
+        value: -18%
+        description: Decrease the cooldown of the Asteroid Destroyer by 18%
+        icon: {fileID: 21300000, guid: 31401bb3075d9c54caab6255de70bc78, type: 3}
+        needs: 3
+        isReady: 1
+        descriptionKey: skillTree.flashlight.flashUltUpg05
+      - id: FlashUltUpgrade_06
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 4
+        isReady: 0
+        descriptionKey: skillTree.flashlight.flashUltUpg06
+      - id: FlashUltUpgrade_07
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 5
+        isReady: 0
+        descriptionKey: skillTree.flashlight.flashUltUpg07
+      - id: FlashUltUpgrade_08
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 4
+        isReady: 0
+        descriptionKey: skillTree.flashlight.flashUltUpg08
+  - name: ZADDY
+    gameIndex: 0
+    age: 32
+    weapon: Nightstick
+    portrait: {fileID: 21300000, guid: 602a323246b18d3439eb6f7963942022, type: 3}
+    stats: {fileID: 11400000, guid: 72310f71592b1424eabe9aeba103a175, type: 2}
+    weaponStats: {fileID: 11400000, guid: 036178738b4d6294d82c0dff008681e1, type: 2}
+    mainAttack:
+      key: 
+      nameKey: UI.heroMainAbility.nightstick
+      name: Punishing Bonk
+      description: Sway the nightstick left and right. Deals medium AoE damage.
+      icon: {fileID: 21300000, guid: e4a0c263dd79cd24e93a0ea79dbe6631, type: 3}
+      locked: 0
+      stats: []
+      upgrades:
+      - id: StickUpgrade_01
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: -1
+        isReady: 0
+        descriptionKey: skillTree.nightstick.stickUpg01
+      - id: StickUpgrade_02
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 0
+        isReady: 0
+        descriptionKey: skillTree.nightstick.stickUpg02
+      - id: StickUpgrade_03
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 1
+        isReady: 0
+        descriptionKey: skillTree.nightstick.stickUpg03
+      - id: StickUpgrade_04
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: -1
+        isReady: 0
+        descriptionKey: skillTree.nightstick.stickUpg04
+      - id: StickUpgrade_05
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 3
+        isReady: 0
+        descriptionKey: skillTree.nightstick.stickUpg05
+      - id: StickUpgrade_06
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 4
+        isReady: 0
+        descriptionKey: skillTree.nightstick.stickUpg06
+      - id: StickUpgrade_07
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 5
+        isReady: 0
+        descriptionKey: skillTree.nightstick.stickUpg07
+      - id: StickUpgrade_08
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 4
+        isReady: 0
+        descriptionKey: skillTree.nightstick.stickUpg08
+    secondaries:
+    - key: SmashGround
+      nameKey: UI.heroSecondaryAbility01.nightstick
+      name: Power Smash
+      description: Leap into the air and slam down, dealing AoE damage and stunning
+        enemies in range for {smashGroundStunTime}s.
+      icon: {fileID: 21300000, guid: 6a066dd6a94f6434fafcd7d70dc03577, type: 3}
+      locked: 0
+      stats:
+      - label: DAMAGE
+        value: '{smashGroundDamage}'
+      - label: RADIUS
+        value: '{smashGroundRadius}m'
+      - label: COOLDOWN
+        value: '{smashGroundCooldown}s'
+      upgrades:
+      - id: SmashGroundUpgrade_01
+        title: Damage
+        value: +25%
+        description: Increase the damage of the Power Smash by 25%
+        icon: {fileID: 21300000, guid: 0d46f826ba3b86b4a8f4b528f91e77d5, type: 3}
+        needs: -1
+        isReady: 1
+        descriptionKey: skillTree.nightstick.smashGroundUpg01
+      - id: SmashGroundUpgrade_02
+        title: Cooldown
+        value: -20%
+        description: Decrease the cooldown of the Power Smash by 20%
+        icon: {fileID: 21300000, guid: 31401bb3075d9c54caab6255de70bc78, type: 3}
+        needs: 0
+        isReady: 1
+        descriptionKey: skillTree.nightstick.smashGroundUpg02
+      - id: SmashGroundUpgrade_03
+        title: Radius
+        value: +25%
+        description: Increase the radius of the Power Smash by 25%
+        icon: {fileID: 21300000, guid: 341563f48ba88424d9893eb4221abaf9, type: 3}
+        needs: 0
+        isReady: 1
+        descriptionKey: skillTree.nightstick.smashGroundUpg03
+      - id: SmashGroundUpgrade_04
+        title: Stun time
+        value: +30%
+        description: Increase the stun time of the Power Smash by 30%
+        icon: {fileID: 21300000, guid: 9dfa608cd8546644390ebd03787f4890, type: 3}
+        needs: 2
+        isReady: 1
+        descriptionKey: skillTree.nightstick.smashGroundUpg04
+      - id: SmashGroundUpgrade_05
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: -1
+        isReady: 0
+        descriptionKey: skillTree.nightstick.smashGroundUpg05
+      - id: SmashGroundUpgrade_06
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 4
+        isReady: 0
+        descriptionKey: skillTree.nightstick.smashGroundUpg06
+      - id: SmashGroundUpgrade_07
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 4
+        isReady: 0
+        descriptionKey: skillTree.nightstick.smashGroundUpg07
+      - id: SmashGroundUpgrade_08
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 6
+        isReady: 0
+        descriptionKey: skillTree.nightstick.smashGroundUpg08
+    - key: Spin
+      nameKey: UI.heroSecondaryAbility02.nightstick
+      name: Judgement Call
+      description: Rapidly spin with the nightstick, gaining movement speed and dealing
+        continuous AoE damage.
+      icon: {fileID: 21300000, guid: 0c02dc064b9310e4f93988ef2b885f99, type: 3}
+      locked: 0
+      stats:
+      - label: DAMAGE
+        value: '{spinDamage}'
+      - label: DURATION
+        value: '{spinDuration}s'
+      - label: COOLDOWN
+        value: '{spinCooldown}s'
+      upgrades:
+      - id: SpinUpgrade_01
+        title: Duration
+        value: +20%
+        description: Increase the duration of the Judgement Call by 20%
+        icon: {fileID: 21300000, guid: 0471fc8dfcc42974cbeb6f7a38994057, type: 3}
+        needs: -1
+        isReady: 1
+        descriptionKey: skillTree.nightstick.spinUpg01
+      - id: SpinUpgrade_02
+        title: Spin speed
+        value: +15%
+        description: Increase the spin speed of the Judgement Call by 15%
+        icon: {fileID: 21300000, guid: b29a9505648659541887e3e335a75e1e, type: 3}
+        needs: 0
+        isReady: 1
+        descriptionKey: skillTree.nightstick.spinUpg02
+      - id: SpinUpgrade_03
+        title: Movement speed
+        value: +100%
+        description: Increase the movement speed during Judgement Call by 100%
+        icon: {fileID: 21300000, guid: be360f9e5756238489e7f4e3c4cda8bd, type: 3}
+        needs: 0
+        isReady: 1
+        descriptionKey: skillTree.nightstick.spinUpg03
+      - id: SpinUpgrade_04
+        title: Healing
+        value: 
+        description: Regenerate health while Judgement Call is active
+        icon: {fileID: 21300000, guid: 76ac7e48751dd2142b27f663100da16f, type: 3}
+        needs: 2
+        isReady: 1
+        descriptionKey: skillTree.nightstick.spinUpg04
+      - id: SpinUpgrade_05
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: -1
+        isReady: 0
+        descriptionKey: skillTree.nightstick.spinUpg05
+      - id: SpinUpgrade_06
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 4
+        isReady: 0
+        descriptionKey: skillTree.nightstick.spinUpg06
+      - id: SpinUpgrade_07
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 4
+        isReady: 0
+        descriptionKey: skillTree.nightstick.spinUpg07
+      - id: SpinUpgrade_08
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 6
+        isReady: 0
+        descriptionKey: skillTree.nightstick.spinUpg08
+    - key: Dash
+      nameKey: UI.heroSecondaryAbility03.nightstick
+      name: Night-Dash
+      description: Dash {dashRange}m forward, knocking back enemies in your path
+        and dealing AoE damage.
+      icon: {fileID: 21300000, guid: f19dcd87a84235448aaa8474d1c6c64f, type: 3}
+      locked: 0
+      stats:
+      - label: DAMAGE
+        value: '{dashDamage}'
+      - label: DASH RANGE
+        value: '{dashRange}m'
+      - label: COOLDOWN
+        value: '{dashCooldown}s'
+      upgrades:
+      - id: DashUpgrade_01
+        title: Damage
+        value: +30%
+        description: Increase the damage of the Night-Dash by 30%
+        icon: {fileID: 21300000, guid: 0d46f826ba3b86b4a8f4b528f91e77d5, type: 3}
+        needs: -1
+        isReady: 1
+        descriptionKey: skillTree.nightstick.dashUpg01
+      - id: DashUpgrade_02
+        title: Cooldown
+        value: -25%
+        description: Decrease the cooldown of the Night-Dash by 25%
+        icon: {fileID: 21300000, guid: 31401bb3075d9c54caab6255de70bc78, type: 3}
+        needs: 0
+        isReady: 1
+        descriptionKey: skillTree.nightstick.dashUpg02
+      - id: DashUpgrade_03
+        title: Range
+        value: +40%
+        description: Increase the range of the Night-Dash by 40%
+        icon: {fileID: 21300000, guid: be360f9e5756238489e7f4e3c4cda8bd, type: 3}
+        needs: 0
+        isReady: 1
+        descriptionKey: skillTree.nightstick.dashUpg03
+      - id: DashUpgrade_04
+        title: Immunity
+        value: 
+        description: Take no damage while dashing
+        icon: {fileID: 21300000, guid: d466b33d10c59ba4f8151c953a85d7a3, type: 3}
+        needs: 2
+        isReady: 1
+        descriptionKey: skillTree.nightstick.dashUpg04
+      - id: DashUpgrade_05
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: -1
+        isReady: 0
+        descriptionKey: skillTree.nightstick.dashUpg05
+      - id: DashUpgrade_06
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 4
+        isReady: 0
+        descriptionKey: skillTree.nightstick.dashUpg06
+      - id: DashUpgrade_07
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 4
+        isReady: 0
+        descriptionKey: skillTree.nightstick.dashUpg07
+      - id: DashUpgrade_08
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 6
+        isReady: 0
+        descriptionKey: skillTree.nightstick.dashUpg08
+    ultimate:
+      key: 
+      nameKey: UI.heroUltimateAbility.nightstick
+      name: Access Denied
+      description: Cast a SWAT shield with your other hand. Grants immunity for {shieldDuration}
+        seconds.
+      icon: {fileID: 21300000, guid: 9fa2a4eb390d7c846923ae8f23ac9331, type: 3}
+      locked: 0
+      stats: []
+      upgrades:
+      - id: StickUltUpgrade_01
+        title: Duration
+        value: +50%
+        description: Increase the duration of Access Denied by 50%
+        icon: {fileID: 21300000, guid: 0471fc8dfcc42974cbeb6f7a38994057, type: 3}
+        needs: -1
+        isReady: 1
+        descriptionKey: skillTree.nightstick.stickUltUpg01
+      - id: StickUltUpgrade_02
+        title: Deflect
+        value: 
+        description: Deflect the damage dealt to the shield
+        icon: {fileID: 21300000, guid: d466b33d10c59ba4f8151c953a85d7a3, type: 3}
+        needs: 0
+        isReady: 1
+        descriptionKey: skillTree.nightstick.stickUltUpg02
+      - id: StickUltUpgrade_03
+        title: Cooldown
+        value: -30%
+        description: Decrease the cooldown of Access Denied by 30%
+        icon: {fileID: 21300000, guid: 31401bb3075d9c54caab6255de70bc78, type: 3}
+        needs: 1
+        isReady: 1
+        descriptionKey: skillTree.nightstick.stickUltUpg03
+      - id: StickUltUpgrade_04
+        title: Slow down
+        value: -100%
+        description: Remove the slow down effect of Access Denied
+        icon: {fileID: 21300000, guid: b29a9505648659541887e3e335a75e1e, type: 3}
+        needs: -1
+        isReady: 1
+        descriptionKey: skillTree.nightstick.stickUltUpg04
+      - id: StickUltUpgrade_05
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 3
+        isReady: 0
+        descriptionKey: skillTree.nightstick.stickUltUpg05
+      - id: StickUltUpgrade_06
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 4
+        isReady: 0
+        descriptionKey: skillTree.nightstick.stickUltUpg06
+      - id: StickUltUpgrade_07
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 5
+        isReady: 0
+        descriptionKey: skillTree.nightstick.stickUltUpg07
+      - id: StickUltUpgrade_08
+        title: TBD
+        value: 
+        description: 
+        icon: {fileID: 21300000, guid: aa40e8247b1ab2e4f9e7c631fbfdd71e, type: 3}
+        needs: 4
+        isReady: 0
+        descriptionKey: skillTree.nightstick.stickUltUpg08
+  - name: EVA
+    gameIndex: 2
+    age: 28
+    weapon: 
+    portrait: {fileID: 21300000, guid: a7a215508a7c78b45832d796b43c5596, type: 3}
+    stats: {fileID: 0}
+    weaponStats: {fileID: 0}
+    mainAttack:
+      key: 
+      nameKey: 
+      name: 
+      description: 
+      icon: {fileID: 0}
+      locked: 0
+      stats: []
+      upgrades: []
+    secondaries: []
+    ultimate:
+      key: 
+      nameKey: 
+      name: 
+      description: 
+      icon: {fileID: 0}
+      locked: 0
+      stats: []
+      upgrades: []

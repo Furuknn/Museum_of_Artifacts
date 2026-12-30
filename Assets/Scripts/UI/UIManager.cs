@@ -53,6 +53,8 @@ public class UIManager : MonoBehaviour, IGameStateListener
         }
         else if (state == EGameState.PAUSE)
         {
+            PauseScreen screen = pausePanel.GetComponentInChildren<PauseScreen>();
+            if (screen != null && screen.IsSubScreenOpen) return;
             GameManager.Instance.ContinueGame();
         }
     }

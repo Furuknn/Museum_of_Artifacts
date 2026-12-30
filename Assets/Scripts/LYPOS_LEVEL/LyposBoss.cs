@@ -60,7 +60,7 @@ public class LyposBoss : MonoBehaviour, IDamageable
     public void StartBoss()
     {
         _bossAwake = true;
-        healthBar.SetActive(true);
+        healthBar.SetActive(false); // the HUD shows the boss health now
     }
     void Update()
     {
@@ -123,8 +123,11 @@ public class LyposBoss : MonoBehaviour, IDamageable
         StartCoroutine(ExposeHeartRoutine());
     }
 
+    public float GetHealthPercent() => _currentHealth / maxHealth;
+
     public void TakeDamage(float damage)
     {
+        CombatEvents.RaiseEnemyHit();
         if (!_isHeartExposed)
         {
             float finalDamage = damage * (1 - damageReduction);

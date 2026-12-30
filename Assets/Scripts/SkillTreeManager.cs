@@ -69,7 +69,7 @@ public class SkillTreeManager : MonoBehaviour
         new("WideUpgrade_03", 2, () => flashlightStatsRuntime.wideExpansionMultiplier *= 1.15f),
         new("WideUpgrade_04", 1, () => Debug.Log("This has not been implemented yet")),
         new("WideUpgrade_05", 2, () => flashlightStatsRuntime.wideSpeed *= 1.1f),
-        new("WideUpgrade_06", 2, () => flashlightStatsRuntime.wideCooldown *= 1.12f),
+        new("WideUpgrade_06", 2, () => flashlightStatsRuntime.wideCooldown /= 1.12f),
         new("WideUpgrade_07", 3, () => Debug.Log("This has not been implemented yet")),
         new("WideUpgrade_08", 1, () => Debug.Log("This has not been implemented yet")),
 
@@ -85,7 +85,7 @@ public class SkillTreeManager : MonoBehaviour
 
         // --- FLASHLIGHT ULTIMATE ---
         new("FlashUltUpgrade_01", 1, () => flashlightStatsRuntime.ultimateDamage *= 1.1f),
-        new("FlashUltUpgrade_02", 1, () => flashlightStatsRuntime.ultimateCameraResistance /= 1.15f),
+        new("FlashUltUpgrade_02", 1, () => flashlightStatsRuntime.ultimateCameraResistance *= 1.15f),
         new("FlashUltUpgrade_03", 2, () => flashlightStatsRuntime.ultimateWindUpTime /= 1.2f),
         new("FlashUltUpgrade_04", 1, () => flashlightStatsRuntime.ultimateHeaviness /= 1.3f),
         new("FlashUltUpgrade_05", 2, () => flashlightStatsRuntime.ultimateCooldown /= 1.18f),
@@ -247,10 +247,9 @@ public class SkillTreeManager : MonoBehaviour
             if (entry.panel != null) entry.panel.SetActive(false);
 
         var match = abilityPanels.Find(e => e.abilityKey == selectedAbility);
-        if (match != null)
+        // SkillTreeScreen reads the ability itself; the panels are only there in older layouts.
+        if (match != null && match.panel != null)
             match.panel.SetActive(true);
-        else
-            Debug.LogWarning($"No panel registered for ability: {selectedAbility}");
     }
 
     public void DeleteUpgradePrefs()
@@ -291,7 +290,9 @@ public class SkillTreeManager : MonoBehaviour
 
 
     public UpgradeDefinition GetUpgrade(string name) =>
-    upgradeLookup.TryGetValue(name, out var u) ? u : null;
+    upgradeLookup != null && upgradeLookup.TryGetValue(name, out var u) ? u : null;
+
+    public static bool IsUnlocked(string name) => PlayerPrefs.GetInt(name, 0) == 1;
 }
 
 

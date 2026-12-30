@@ -28,7 +28,7 @@ public class XpGainObject : MonoBehaviour
 
         //if(GetComponent<Collider>()) GetComponent<Collider>().isTrigger = true; 
 
-        playerGO = FindObjectOfType<ThirdPersonController>().gameObject;
+        playerGO = FindFirstObjectByType<ThirdPersonController>().gameObject;
 
         transform.rotation = Quaternion.Euler(0, Random.Range(0, 360), 0);
         rb.AddForce(transform.forward * forceMultiply + Vector3.up * forceMultiply, ForceMode.Impulse);

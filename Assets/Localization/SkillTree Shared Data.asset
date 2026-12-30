@@ -183,6 +183,74 @@ MonoBehaviour:
     m_Key: skillTree.flashlight.flashUltUpg08
     m_Metadata:
       m_Items: []
+  - m_Id: 94301841645363200
+    m_Key: skillTree.pointAvailable
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334720
+    m_Key: skillTree.nightstick.smashGroundUpg01
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334721
+    m_Key: skillTree.nightstick.smashGroundUpg02
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334722
+    m_Key: skillTree.nightstick.smashGroundUpg03
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334723
+    m_Key: skillTree.nightstick.smashGroundUpg04
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334724
+    m_Key: skillTree.nightstick.spinUpg01
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334725
+    m_Key: skillTree.nightstick.spinUpg02
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334726
+    m_Key: skillTree.nightstick.spinUpg03
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334727
+    m_Key: skillTree.nightstick.spinUpg04
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334728
+    m_Key: skillTree.nightstick.dashUpg01
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334729
+    m_Key: skillTree.nightstick.dashUpg02
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334730
+    m_Key: skillTree.nightstick.dashUpg03
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334731
+    m_Key: skillTree.nightstick.dashUpg04
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334732
+    m_Key: skillTree.nightstick.stickUltUpg01
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334733
+    m_Key: skillTree.nightstick.stickUltUpg02
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334734
+    m_Key: skillTree.nightstick.stickUltUpg03
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334735
+    m_Key: skillTree.nightstick.stickUltUpg04
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

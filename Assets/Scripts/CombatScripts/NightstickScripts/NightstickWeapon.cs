@@ -77,7 +77,7 @@ public class NightstickWeapon : WeaponBase
 
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.R)) UltimateAttack();
+        if (GameSettings.WasKeyPressed(GameKey.UltimateAttack)) UltimateAttack();
     }
     public override void MainAttack()
     {
@@ -355,7 +355,7 @@ public class NightstickWeapon : WeaponBase
         _canDash = false;
         anim.SetTrigger("DashAttack");
         dashParticle.Play();
-        ChangeFOV(70, 0.1f);
+        ChangeFOV(GameSettings.FieldOfView + 10f, 0.1f);
         // 1. Hedef konumu hesapla (Karakterin baktýðý yönde _dashRange kadar ileri)
         Transform player = ThirdPersonController.Instance.transform;
         
@@ -385,7 +385,7 @@ public class NightstickWeapon : WeaponBase
                 // 3. Hareket bittiðinde saldýrýyý tetikle
                 player.forward = forward;
                 //M2DashAttack();
-                ChangeFOV(60, 0.1f);
+                ChangeFOV(GameSettings.FieldOfView, 0.1f);
             });
 
         // Dash süresi kadar bekle
@@ -449,6 +449,9 @@ public class NightstickWeapon : WeaponBase
         // Deðerin tam sýfýr olduðundan emin ol
         mat.SetColor("_BaseColor", endColor);
     }
+    public override bool IsSecondaryInUse => (_smashActive && !_canSmash) || (_spinActive && !_canSpin) || (_dashActive && !_canDash) || _isDashing;
+    public override bool IsUltimateInUse => !_canUlti || shield.activeSelf;
+
     public override void UltimateAttack()
     {
         Shield();

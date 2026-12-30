@@ -82,7 +82,7 @@ public class EnemyBase : MonoBehaviour, IEnemy, IDamageable
     protected virtual void Start()
     {
         currentHealth = maxHealth;
-        player = FindObjectOfType<ThirdPersonController>()?.transform;
+        player = FindFirstObjectByType<ThirdPersonController>()?.transform;
 
         if (healthBarRoot != null)
         {
@@ -142,11 +142,12 @@ public class EnemyBase : MonoBehaviour, IEnemy, IDamageable
 
         GetComponent<EnemyHitFeedback>()?.OnHit();
         SpawnDamageNumber(damage);
+        CombatEvents.RaiseEnemyHit();
 
         // --- UPDATED UI LOGIC ---
         if (healthBarRoot != null)
         {
-            healthBarRoot.SetActive(true);
+            healthBarRoot.SetActive(GameSettings.EnemyHealthBars && !isBoss); // the HUD has the bar of a boss
             if (healthBarCanvasGroup != null)
             {
                 healthBarCanvasGroup.alpha = 1f; // Instantly pop back to full opacity
@@ -392,7 +393,6 @@ public class EnemyBase : MonoBehaviour, IEnemy, IDamageable
             }
         }
 
-        Debug.LogWarning($"{name}: No stun clip found, defaulting to 1s.");
         cachedStunClipLength = 1f;
     }
 

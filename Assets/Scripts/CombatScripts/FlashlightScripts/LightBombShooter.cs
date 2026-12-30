@@ -75,8 +75,8 @@ public class LightBombShooter : MonoBehaviour, IBeam
         if (rb != null)
         {
             rb.mass = mass;
-            rb.drag = drag;
-            rb.velocity = GetThrowVelocity(direction);
+            rb.linearDamping = drag;
+            rb.linearVelocity = GetThrowVelocity(direction);
         }
 
         if (hudManager != null)

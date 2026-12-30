@@ -40,6 +40,11 @@ public class PlayerHealthManager : MonoBehaviour
         immune = state;
     }
 
+    public float GetHealth()
+    {
+        return health;
+    }
+
     public float GetMaxHealth()
     {
         return maxHealth;

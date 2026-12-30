@@ -206,6 +206,7 @@ public class CardGameManager : MonoBehaviour
 
     private void Start()
     {
+        LocalizedLabel.ShowAll(gameObject.scene, "dolvaris");
         if (GameManager.Instance != null)
         {
             if (GameManager.Instance.currentHeroIndex == 0)
@@ -725,7 +726,7 @@ public class CardGameManager : MonoBehaviour
 
     void CardEffect(string text, Color color, float time)
     {
-        cardEffect.text = text;
+        cardEffect.text = GameText.GetNumbered("dolvaris", text);
         cardEffect.color = color;
         cardEffect.DOColor(color, time).OnComplete(() => cardEffect.DOColor(new Color(1,1,1,0),time/2));
         cardEffect.transform.DOScale(1.5f, time);

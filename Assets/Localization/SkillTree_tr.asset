@@ -109,7 +109,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 8131341234187
-    m_Localized: "Geni\u015Fleyen I\u015F\u0131n\u0131n s\xFCratini %10 art\u0131t"
+    m_Localized: "Geni\u015Fleyen I\u015F\u0131n\u0131n s\xFCratini %10 art\u0131r"
     m_Metadata:
       m_Items: []
   - m_Id: 8131341234188
@@ -130,7 +130,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 8131341234194
-    m_Localized: "I\u015F\u0131k Bombas\u0131n\u0131n etki s\xFCresinin %20 art\u0131r"
+    m_Localized: "I\u015F\u0131k Bombas\u0131n\u0131n etki s\xFCresini %20 art\u0131r"
     m_Metadata:
       m_Items: []
   - m_Id: 8131341234195
@@ -197,6 +197,79 @@ MonoBehaviour:
       m_Items: []
   - m_Id: 49441859219456
     m_Localized: YETENEK PUANIN MEVCUT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841645363200
+    m_Localized: YETENEK PUANIN MEVCUT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334720
+    m_Localized: "Y\u0131k\u0131c\u0131 Darbe'nin hasar\u0131n\u0131 %25 art\u0131r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334721
+    m_Localized: "Y\u0131k\u0131c\u0131 Darbe'nin bekleme s\xFCresini %20 azalt"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334722
+    m_Localized: "Y\u0131k\u0131c\u0131 Darbe'nin etki alan\u0131n\u0131 %25 art\u0131r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334723
+    m_Localized: "Y\u0131k\u0131c\u0131 Darbe'nin sersemletme s\xFCresini %30 art\u0131r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334724
+    m_Localized: "Topa\xE7'\u0131n etki s\xFCresini %20 art\u0131r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334725
+    m_Localized: "Topa\xE7'\u0131n d\xF6n\xFC\u015F h\u0131z\u0131n\u0131 %15 art\u0131r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334726
+    m_Localized: "Topa\xE7 s\u0131ras\u0131ndaki hareket h\u0131z\u0131n\u0131 %100
+      art\u0131r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334727
+    m_Localized: "Topa\xE7 aktifken can\u0131n yenilenir"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334728
+    m_Localized: "\u0130\xE7inden Ge\xE7 yetene\u011Finin hasar\u0131n\u0131 %30
+      art\u0131r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334729
+    m_Localized: "\u0130\xE7inden Ge\xE7 yetene\u011Finin bekleme s\xFCresini %25
+      azalt"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334730
+    m_Localized: "\u0130\xE7inden Ge\xE7 yetene\u011Finin menzilini %40 art\u0131r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334731
+    m_Localized: "At\u0131l\u0131rken hasar almazs\u0131n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334732
+    m_Localized: "Eri\u015Fim Engellendi yetene\u011Finin etki s\xFCresini %50 art\u0131r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334733
+    m_Localized: "Kalkana gelen hasar\u0131 geri yans\u0131t"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334734
+    m_Localized: "Eri\u015Fim Engellendi yetene\u011Finin bekleme s\xFCresini %30
+      azalt"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94301841666334735
+    m_Localized: "Eri\u015Fim Engellendi yetene\u011Finin yava\u015Flatma etkisini
+      kald\u0131r"
     m_Metadata:
       m_Items: []
   references:

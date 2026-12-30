@@ -357,6 +357,820 @@ MonoBehaviour:
     m_Localized: TURKISH
     m_Metadata:
       m_Items: []
+  - m_Id: 96145799778394112
+    m_Localized: CONTINUE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799816142848
+    m_Localized: Version 4.0 Beta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799816142849
+    m_Localized: QUIT THE GAME?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799816142850
+    m_Localized: CANCEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799816142851
+    m_Localized: GAMEPLAY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337152
+    m_Localized: KEYBOARD + MOUSE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337153
+    m_Localized: AUDIO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337154
+    m_Localized: VIDEO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337155
+    m_Localized: GRAPHICS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337156
+    m_Localized: REVERT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337157
+    m_Localized: Field of View
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337159
+    m_Localized: Camera Shake
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337160
+    m_Localized: Crosshair
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337161
+    m_Localized: Enemy Health Bars
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337162
+    m_Localized: Language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337163
+    m_Localized: Mouse Sensitivity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337164
+    m_Localized: Invert Vertical Look
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337165
+    m_Localized: Move
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337166
+    m_Localized: Jump
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337167
+    m_Localized: Sprint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337168
+    m_Localized: Interact
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337169
+    m_Localized: Main Attack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337170
+    m_Localized: Secondary Ability
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337171
+    m_Localized: Ultimate Ability
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337172
+    m_Localized: Pause
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337173
+    m_Localized: Master Volume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337174
+    m_Localized: Music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337175
+    m_Localized: Effects
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337176
+    m_Localized: Interface
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337177
+    m_Localized: Mute in Background
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337178
+    m_Localized: Display Mode
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337179
+    m_Localized: Resolution
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337180
+    m_Localized: Frame Rate Limit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337181
+    m_Localized: V-Sync
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337182
+    m_Localized: Brightness
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337183
+    m_Localized: Quality
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337184
+    m_Localized: Shadows
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337185
+    m_Localized: Textures
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337186
+    m_Localized: Anti-aliasing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337187
+    m_Localized: Bloom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337188
+    m_Localized: Motion Blur
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337189
+    m_Localized: Fullscreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337190
+    m_Localized: Borderless
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337191
+    m_Localized: Windowed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337192
+    m_Localized: Unlimited
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337193
+    m_Localized: Performant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337194
+    m_Localized: Balanced
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337195
+    m_Localized: High Fidelity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337196
+    m_Localized: Off
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337197
+    m_Localized: Low
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337198
+    m_Localized: Medium
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337199
+    m_Localized: High
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337200
+    m_Localized: Left Mouse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337201
+    m_Localized: Right Mouse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337202
+    m_Localized: Middle Mouse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337203
+    m_Localized: Mouse 4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337204
+    m_Localized: Mouse 5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337205
+    m_Localized: Space
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337206
+    m_Localized: Up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337207
+    m_Localized: Down
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337208
+    m_Localized: Left
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337209
+    m_Localized: Right
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337210
+    m_Localized: Left Shift
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337211
+    m_Localized: Right Shift
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337212
+    m_Localized: Left Control
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337213
+    m_Localized: Right Control
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337214
+    m_Localized: Left Alt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337215
+    m_Localized: Right Alt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337216
+    m_Localized: OVERVIEW
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337217
+    m_Localized: SKILLS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337218
+    m_Localized: LOADOUT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337219
+    m_Localized: START RUN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337220
+    m_Localized: Age
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337221
+    m_Localized: Weapon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337222
+    m_Localized: Health
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337223
+    m_Localized: DAMAGE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337224
+    m_Localized: DURATION
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337225
+    m_Localized: COOLDOWN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337226
+    m_Localized: RADIUS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337227
+    m_Localized: DASH RANGE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337228
+    m_Localized: PAUSED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337229
+    m_Localized: QUIT TO DESKTOP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337230
+    m_Localized: Location
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337231
+    m_Localized: Weapon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337232
+    m_Localized: Ability
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337233
+    m_Localized: Skill points
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337234
+    m_Localized: None
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337235
+    m_Localized: Cost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337236
+    m_Localized: Points
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337237
+    m_Localized: Damage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337238
+    m_Localized: Projectile speed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337239
+    m_Localized: Double damage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337240
+    m_Localized: Cooldown
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337241
+    m_Localized: Range
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337242
+    m_Localized: Surface area
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337243
+    m_Localized: Duration
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337244
+    m_Localized: Tick interval
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337245
+    m_Localized: Camera resistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337246
+    m_Localized: Slow down
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337247
+    m_Localized: Radius
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337248
+    m_Localized: Stun time
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337249
+    m_Localized: Spin speed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337250
+    m_Localized: Movement speed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799820337251
+    m_Localized: Healing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531456
+    m_Localized: Immunity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531457
+    m_Localized: Deflect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531458
+    m_Localized: Lv
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531459
+    m_Localized: SKILL POINT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531460
+    m_Localized: SKILL POINTS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531461
+    m_Localized: Museum
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531462
+    m_Localized: Goblin King
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531463
+    m_Localized: Museum
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531464
+    m_Localized: Skill Tree
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531465
+    m_Localized: Answer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531466
+    m_Localized: Take
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531467
+    m_Localized: Place
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531468
+    m_Localized: Choose
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531469
+    m_Localized: Confirm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531470
+    m_Localized: Show
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531471
+    m_Localized: Press
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531472
+    m_Localized: Interact
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531473
+    m_Localized: Enter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531474
+    m_Localized: Answer the phone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531475
+    m_Localized: Touch the apple tree
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531476
+    m_Localized: Enter the Greed exhibit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531477
+    m_Localized: Enter the Lypos exhibit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531478
+    m_Localized: Enter the Threnos exhibit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531479
+    m_Localized: Enter the Dolvaris exhibit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531480
+    m_Localized: Defeat the enemies
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531481
+    m_Localized: Find the boss
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531482
+    m_Localized: Defeat the Goblin King
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531483
+    m_Localized: Defeat Lypos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531484
+    m_Localized: Defeat Threnos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531485
+    m_Localized: Enter the portal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531486
+    m_Localized: Open the castle gate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531487
+    m_Localized: Enter the castle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531488
+    m_Localized: YOU DIED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531489
+    m_Localized: 'End of Demo
+
+      Thanks for Playing'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531490
+    m_Localized: Choose your character
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531491
+    m_Localized: Restart
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531492
+    m_Localized: '- YOU LOST -'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531493
+    m_Localized: ~ YOU WON ~
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531494
+    m_Localized: Skip Turn (+1 Move)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531495
+    m_Localized: 'Zaddy: 1.2x Defence Bonus'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531496
+    m_Localized: 'Harper: 1.2x Damage Bonus'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531497
+    m_Localized: ACTION
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531498
+    m_Localized: FATE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531499
+    m_Localized: L E T ' S   S T A R T
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531500
+    m_Localized: Cards over! Shuffling new deck...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531501
+    m_Localized: COUNTDOWNS DESTROYED!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531502
+    m_Localized: Moves
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531503
+    m_Localized: Cards
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531504
+    m_Localized: Max Defense!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531505
+    m_Localized: Defense
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531506
+    m_Localized: Max Heal!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531507
+    m_Localized: Heal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531508
+    m_Localized: BLOCKED!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531509
+    m_Localized: COMBO DAMAGE!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531510
+    m_Localized: True Damage!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531511
+    m_Localized: Damage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531512
+    m_Localized: If the door on the right tells the truth, the right one is the correct
+      door.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531513
+    m_Localized: If the one on the left is lying, I am the correct door.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799824531514
+    m_Localized: The door on the right is lying.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725760
+    m_Localized: If the door on the left tells the truth, I am the correct door.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725761
+    m_Localized: If the yellow door tells the truth, I am the correct door.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725762
+    m_Localized: The blue door is lying.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725763
+    m_Localized: Go through the red door.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725764
+    m_Localized: The door on the left tells the truth.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725765
+    m_Localized: The door on the left is lying.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725766
+    m_Localized: The door in the middle is lying.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725767
+    m_Localized: Go through the blue door.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725768
+    m_Localized: The door in the middle tells the truth.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725769
+    m_Localized: If the red one is lying, I am the correct door.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725770
+    m_Localized: The blue one tells the truth.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725771
+    m_Localized: I am the correct door.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725772
+    m_Localized: Go through the green door.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725773
+    m_Localized: The correct door is the second one of us.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725774
+    m_Localized: The yellow door tells the truth.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725775
+    m_Localized: The correct door is the red one.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725776
+    m_Localized: If the yellow door tells the truth, the door on the right does too.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725777
+    m_Localized: The second door tells the truth.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725778
+    m_Localized: The correct door is red.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725779
+    m_Localized: The blue door tells the truth.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725780
+    m_Localized: The green door is lying.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725781
+    m_Localized: The correct door is yellow.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725782
+    m_Localized: The green door tells the truth.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725783
+    m_Localized: The orange door is lying.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725784
+    m_Localized: The orange door tells the truth.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725785
+    m_Localized: I am the correct door.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725786
+    m_Localized: The correct door is orange.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725787
+    m_Localized: The yellow door is lying.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799828725788
+    m_Localized: The correct door is not red.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799849697280
+    m_Localized: Continuously shoot blue light beams. Deals low single target damage.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799849697281
+    m_Localized: Fire a beam that widens as it travels, piercing all and dealing
+      AoE damage.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799849697282
+    m_Localized: Hold to aim, release to launch a bomb. Explodes on impact, dealing
+      AoE damage every {bombTick}s.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799849697283
+    m_Localized: Unleash a strong, heavy red beam that lasts {ultimateDuration} seconds
+      and deals high AoE damage over time.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799849697284
+    m_Localized: Sway the nightstick left and right. Deals medium AoE damage.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799849697285
+    m_Localized: Leap into the air and slam down, dealing AoE damage and stunning
+      enemies in range for {smashGroundStunTime}s.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799849697286
+    m_Localized: Rapidly spin with the nightstick, gaining movement speed and dealing
+      continuous AoE damage.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799849697287
+    m_Localized: Dash {dashRange}m forward, knocking back enemies in your path and
+      dealing AoE damage.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 96145799849697288
+    m_Localized: Cast a SWAT shield with your other hand. Grants immunity for {shieldDuration}
+      seconds.
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds:
